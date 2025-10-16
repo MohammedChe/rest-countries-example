@@ -43,7 +43,7 @@ export default function Home ({ query }) {
 
     return (
         <div>
-            <h1>Home</h1>
+            <h1>Homepage</h1>
             
             {countryCards}
         </div>
